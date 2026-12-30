@@ -109,21 +109,6 @@ Software:
 ```
 <br>
 
-## Why This Repository Exists
-
-I was planning to buy Zorin OS Pro.<br>
-During installation, my existing windows and macOs BOOTx64.EFI was overridden by Zorin's bootloader.<br> This was an EFI partition on an entirely separate NVMe drive. Not Zorin's EFI partition. Not Zorin's drive. But another drive, entirely hijacking an existing chain loader!.<br>
-I could just about forgive that ***but*** Zorin ***also*** installed a ***second*** bootloader on its ***own*** EFI partition ***which*** removed all other UEFI boot entries from the BIOS accept for Zorin!<br>
-
-So I restored my windows and macOS bootloader(s) and reset my BIOS, checked both booted fine and then booted back into Zorin via my chain-loader pointing at Zorin's EFI grubx64.<br> Another reboot later and the boot priority was changed ***again***!. My chain-loader had no BIOS entry ***yet again***!<br>
-
-I was annoyed so I went on a rampage mission hungry for sweet revenge!<br>
-This repository is the result Zorin OS 18 Pro free and a rant.<br>
-Make of that what you will.
-<br><br>
-The trick - for anyone installing a multi boot system - is to DISABLE the Zorin boot option in the BIOS completely and let your 
-chain-loader handle the rest. Make sure you pul all other drives out of the machine to install<br>
-<br>
 
 # Credits
 
