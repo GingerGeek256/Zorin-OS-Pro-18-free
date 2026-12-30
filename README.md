@@ -46,7 +46,6 @@ Software:
 - Xournal++
 - Scribus
 - Apostrophe Graphics and photography
-- GIMP
 - Krita
 - Inkscape
 - Darktable
