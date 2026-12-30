@@ -1,0 +1,16 @@
+org.gtk.Gtk3theme.ZorinBlue-Dark
+org.gtk.Gtk3theme.ZorinBlue-Light
+org.gtk.Gtk3theme.ZorinBrown-Dark
+org.gtk.Gtk3theme.ZorinBrown-Light
+org.gtk.Gtk3theme.ZorinGreen-Dark
+org.gtk.Gtk3theme.ZorinGreen-Light
+org.gtk.Gtk3theme.ZorinGrey-Dark
+org.gtk.Gtk3theme.ZorinGrey-Light
+org.gtk.Gtk3theme.ZorinOrange-Dark
+org.gtk.Gtk3theme.ZorinOrange-Light
+org.gtk.Gtk3theme.ZorinPurple-Dark
+org.gtk.Gtk3theme.ZorinPurple-Light
+org.gtk.Gtk3theme.ZorinRed-Dark
+org.gtk.Gtk3theme.ZorinRed-Light
+org.gtk.Gtk3theme.ZorinYellow-Dark
+org.gtk.Gtk3theme.ZorinYellow-Light
